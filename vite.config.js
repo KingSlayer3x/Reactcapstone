@@ -4,6 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  // Deployed to GitHub Pages at https://kingslayer3x.github.io/Reactcapstone/
+  base: '/Reactcapstone/',
   plugins: [react(),
     tailwindcss(),
   ],

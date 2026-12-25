@@ -1,5 +1,5 @@
 {
-  "name": "coursera-app",
+  "name": "little-lemon-reservation",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -37,16 +37,24 @@
     "vitest": "^4.1.9"
   },
   "description": "Little Lemon front-end capstone reservation app",
-  "main": "eslint.config.js",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/KingSlayer3x/Reactcapstone.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "little-lemon",
+    "react",
+    "vite",
+    "react-router",
+    "tailwindcss",
+    "restaurant",
+    "reservation",
+    "capstone"
+  ],
+  "author": "Ali Alomar",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/KingSlayer3x/Reactcapstone/issues"
   },
-  "homepage": "https://github.com/KingSlayer3x/Reactcapstone#readme"
+  "homepage": "https://kingslayer3x.github.io/Reactcapstone/"
 }
